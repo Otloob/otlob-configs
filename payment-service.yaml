@@ -23,7 +23,7 @@ spring:
 
 otlob:
   internal-service:
-    token: "${PAYMENT_SERVICE_TOKEN}"
+    token: "${PAYMENT_SERVICE_TOKEN:}"
 
 paymob:
   base-url: "${PAYMOB_BASE_URL:https://accept.paymob.com}"
